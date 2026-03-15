@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prima Pet Primavera - Produtos para o seu pet com atendimento de qualidade em Duque de Caxias, RJ.">
+    <title>Prima Pet Primavera | Pet Shop</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Nunito for a friendly, rounded look -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        pet: {
+                            green: '#10b981', // Emerald 500
+                            darkgreen: '#047857', // Emerald 700
+                            yellow: '#fbbf24', // Amber 400
+                            blue: '#e0f2fe', // Sky 100
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(4, 120, 87, 0.7), rgba(4, 120, 87, 0.8)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2 text-pet-darkgreen font-bold text-2xl">
+                <i class="fa-solid fa-paw text-pet-yellow"></i>
+                Prima Pet
+            </div>
+            <nav class="hidden md:flex gap-6 font-semibold text-gray-600">
+                <a href="#sobre" class="hover:text-pet-green transition">Sobre</a>
+                <a href="#servicos" class="hover:text-pet-green transition">Serviços</a>
+                <a href="#avaliacoes" class="hover:text-pet-green transition">Avaliações</a>
+                <a href="#contato" class="hover:text-pet-green transition">Contato</a>
+            </nav>
+            <a href="https://wa.me/552136565680" target="_blank" class="hidden md:flex bg-pet-green hover:bg-pet-darkgreen text-white px-5 py-2 rounded-full font-bold items-center gap-2 transition shadow-md">
+                <i class="fa-brands fa-whatsapp text-xl"></i> Pedir agora
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero-bg text-white py-20 md:py-32 px-4 text-center">
+        <div class="max-w-4xl mx-auto flex flex-col items-center">
+            <span class="bg-pet-yellow text-pet-darkgreen font-bold px-4 py-1 rounded-full mb-4 text-sm tracking-wide uppercase shadow-sm">
+                A sua loja de confiança
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 drop-shadow-lg">
+                Prima Pet Primavera
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 font-semibold max-w-2xl drop-shadow-md">
+                Produtos para o seu pet com atendimento de qualidade e carinho que eles merecem.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+                <a href="https://wa.me/552136565680" target="_blank" class="bg-pet-yellow hover:bg-yellow-500 text-pet-darkgreen font-bold py-4 px-8 rounded-full flex justify-center items-center gap-2 transition transform hover:-translate-y-1 shadow-lg text-lg">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    Pedir pelo WhatsApp
+                </a>
+                <a href="#contato" class="bg-pet-darkgreen border-2 border-white hover:bg-white hover:text-pet-darkgreen text-white font-bold py-4 px-8 rounded-full flex justify-center items-center gap-2 transition transform hover:-translate-y-1 shadow-lg text-lg">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Ver localização
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Sobre a loja -->
+    <section id="sobre" class="py-20 px-4 bg-pet-blue">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80" alt="Cachorro feliz" class="rounded-3xl shadow-xl border-4 border-white transform -rotate-2 hover:rotate-0 transition duration-500">
+            </div>
+            <div class="w-full md:w-1/2">
+                <div class="inline-flex items-center gap-2 text-pet-green font-bold mb-3">
+                    <i class="fa-solid fa-bone"></i>
+                    <span>Conheça a nossa loja</span>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-6">
+                    Tudo o que seu melhor amigo precisa
+                </h2>
+                <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                    Na <strong>Prima Pet Primavera</strong>, nós entendemos que o seu pet é parte da família. Por isso, oferecemos um <strong>atendimento atencioso</strong> e personalizado para cada cliente que nos procura, seja na loja física ou pelos nossos canais digitais.
+                </p>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-lg font-semibold text-gray-700">
+                            <div class="bg-pet-yellow p-2 rounded-full text-white w-10 h-10 flex items-center justify-center">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            Atendimento atencioso e dedicado
+                        </li>
+                        <li class="flex items-center gap-3 text-lg font-semibold text-gray-700">
+                            <div class="bg-pet-green p-2 rounded-full text-white w-10 h-10 flex items-center justify-center">
+                                <i class="fa-solid fa-box-open"></i>
+                            </div>
+                            Loja sempre limpa e organizada
+                        </li>
+                        <li class="flex items-center gap-3 text-lg font-semibold text-gray-700">
+                            <div class="bg-blue-400 p-2 rounded-full text-white w-10 h-10 flex items-center justify-center">
+                                <i class="fa-solid fa-motorcycle"></i>
+                            </div>
+                            Serviço de entrega (Delivery) rápido
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Serviços -->
+    <section id="servicos" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4">Nossos Serviços</h2>
+            <p class="text-lg text-gray-600 mb-12 max-w-2xl mx-auto">Facilidade e conforto para você e seu animal de estimação.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Serviço 1 -->
+                <div class="bg-gray-50 p-8 rounded-3xl text-center hover:shadow-lg transition border border-gray-100 hover:border-pet-green group">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm group-hover:bg-pet-green group-hover:text-white transition text-pet-green text-3xl">
+                        <i class="fa-solid fa-shop"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Produtos para Pets</h3>
+                    <p class="text-gray-600">Ampla variedade de rações, petiscos, brinquedos e acessórios.</p>
+                </div>
+                <!-- Serviço 3 -->
+                <div class="bg-gray-50 p-8 rounded-3xl text-center hover:shadow-lg transition border border-gray-100 hover:border-green-500 group">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm group-hover:bg-green-500 group-hover:text-white transition text-green-500 text-4xl">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Via WhatsApp</h3>
+                    <p class="text-gray-600">Peça de forma rápida e prática diretamente do seu celular.</p>
+                </div>
+                <!-- Serviço 4 -->
+                <div class="bg-gray-50 p-8 rounded-3xl text-center hover:shadow-lg transition border border-gray-100 hover:border-blue-500 group">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm group-hover:bg-blue-500 group-hover:text-white transition text-blue-500 text-3xl">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Entrega (Delivery)</h3>
+                    <p class="text-gray-600">Receba suas compras no conforto da sua casa com agilidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Avaliações de clientes -->
+    <section id="avaliacoes" class="py-20 px-4 bg-pet-green text-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4">O que dizem nossos clientes</h2>
+                <div class="flex items-center justify-center gap-3 text-2xl font-bold bg-white/10 inline-flex px-6 py-3 rounded-full">
+                    <div class="text-pet-yellow flex gap-1">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span>4.3 / 5</span>
+                    <span class="text-sm font-normal opacity-80 ml-2">(19 avaliações)</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Comentário 1 -->
+                <div class="bg-white text-gray-800 p-8 rounded-3xl shadow-lg relative mt-4">
+                    <div class="absolute -top-5 left-8 bg-pet-yellow text-white w-10 h-10 rounded-full flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="flex text-pet-yellow text-sm mb-4 mt-2">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-lg italic text-gray-600 font-medium">
+                        "Gostei muito do atendimento pelo WhatsApp e também da entrega. A equipe foi muito simpática."
+                    </p>
+                    <div class="mt-6 font-bold flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500"><i class="fa-solid fa-user"></i></div>
+                        Cliente Verificado
+                    </div>
+                </div>
+
+                <!-- Comentário 2 -->
+                <div class="bg-white text-gray-800 p-8 rounded-3xl shadow-lg relative mt-4">
+                    <div class="absolute -top-5 left-8 bg-pet-yellow text-white w-10 h-10 rounded-full flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="flex text-pet-yellow text-sm mb-4 mt-2">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-lg italic text-gray-600 font-medium">
+                        "Uma das únicas lojas que o telefone realmente funciona. Atendimento e entrega muito atenciosos."
+                    </p>
+                    <div class="mt-6 font-bold flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500"><i class="fa-solid fa-user"></i></div>
+                        Cliente Verificado
+                    </div>
+                </div>
+
+                <!-- Comentário 3 -->
+                <div class="bg-white text-gray-800 p-8 rounded-3xl shadow-lg relative mt-4">
+                    <div class="absolute -top-5 left-8 bg-pet-yellow text-white w-10 h-10 rounded-full flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="flex text-pet-yellow text-sm mb-4 mt-2">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="text-lg italic text-gray-600 font-medium">
+                        "Atendimento bom e ambiente limpo."
+                    </p>
+                    <div class="mt-6 font-bold flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500"><i class="fa-solid fa-user"></i></div>
+                        Cliente Verificado
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contato e Localização -->
+    <section id="contato" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row border border-gray-100">
+            
+            <!-- Informações -->
+            <div class="w-full lg:w-1/2 p-10 md:p-14">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-8">Venha nos visitar ou peça de casa!</h2>
+                
+                <div class="space-y-6 mb-10">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-pet-blue p-3 rounded-full text-pet-green mt-1">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg">Endereço</h4>
+                            <p class="text-gray-600">Rua Agostinho de Oliveira, 138<br>Jardim Primavera<br>Duque de Caxias – RJ<br>CEP: 25220-020, Brasil</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="bg-pet-blue p-3 rounded-full text-pet-green mt-1">
+                            <i class="fa-solid fa-phone text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg">Telefone</h4>
+                            <p class="text-gray-600 text-xl font-semibold">(21) 3656-5680</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-50 p-3 rounded-full text-red-500 mt-1">
+                            <i class="fa-regular fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg">Horário de funcionamento</h4>
+                            <p class="text-red-500 font-semibold">Fechado no momento</p>
+                            <p class="text-gray-600">Abre domingo às 08:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <a href="https://wa.me/552136565680" target="_blank" class="w-full bg-[#25D366] hover:bg-[#1ebe57] text-white font-bold py-4 px-6 rounded-2xl flex justify-center items-center gap-3 transition shadow-md text-lg">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Abrir conversa no WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mapa -->
+            <div class="w-full lg:w-1/2 min-h-[400px] bg-gray-200 relative">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Rua%20Agostinho%20de%20Oliveira,%20138,%20Jardim%20Primavera,%20Duque%20de%20Caxias&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0; position: absolute; top:0; left:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Rodapé -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-4 border-t-4 border-pet-green">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2 text-white font-bold text-2xl mb-2">
+                    <i class="fa-solid fa-paw text-pet-yellow"></i>
+                    Prima Pet Primavera
+                </div>
+                <p class="text-gray-400">O melhor para o seu pet, sempre.</p>
+            </div>
+            
+            <div class="text-sm">
+                <p><i class="fa-solid fa-phone mr-2 text-pet-yellow"></i> (21) 3656-5680</p>
+                <p class="mt-1"><i class="fa-solid fa-location-dot mr-2 text-pet-yellow"></i> Rua Agostinho de Oliveira, 138 - Duque de Caxias, RJ</p>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-8 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
+            &copy; 2024 Prima Pet Primavera. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- 6. Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/552136565680" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-[#1ebe57] transition transform hover:scale-110 z-50 animate-bounce" aria-label="Falar no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
